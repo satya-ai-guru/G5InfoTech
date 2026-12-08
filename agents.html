@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enterprise AI Agents, MCP, A2A &amp; RAG Architecture | G5InfoTech</title>
+  <meta name="description" content="Architect production-grade AI agents and compound AI systems with Model Context Protocol (MCP), Agent-to-Agent (A2A) orchestration, hybrid Enterprise RAG, and Microsoft Copilot Studio.">
+  <link rel="icon" href="assets/images/g5-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="G5InfoTech Home">
+        <img src="assets/images/g5-logo.png" alt="G5InfoTech Logo" class="brand-logo" width="60" height="40">
+        <span class="brand-wordmark">
+          <span class="brand-name">G5InfoTech</span>
+          <span class="brand-sub">AI Transformation &amp; Agents</span>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="transformation.html">AI Transformation</a></li>
+          <li><a href="agents.html" aria-current="page">AI Agents</a></li>
+          <li><a href="sdlc.html">AI-Powered SDLC</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html?track=agents" class="btn btn-primary btn-sm">Architect Your Agents</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="transformation.html">AI Transformation</a>
+    <a href="agents.html" aria-current="page">AI Agents &amp; Architecture</a>
+    <a href="sdlc.html">AI-Powered SDLC</a>
+    <a href="services.html">Advisory &amp; Services</a>
+    <a href="insights.html">Insights &amp; Webinars</a>
+    <a href="about.html">About &amp; Leadership</a>
+    <a href="contact.html?track=agents" class="btn btn-primary">Architect Your Agents</a>
+  </div>
+
+  <main>
+    <!-- Dark Architectural Hero -->
+    <section class="band-dark page-hero-dark">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>AI Agents &amp; Architecture</span></div>
+        <div class="page-hero-grid">
+          <div>
+            <span class="eyebrow">From Passive Chat to Governed Autonomy</span>
+            <h1 style="margin-bottom:1.1rem;">Enterprise AI Agents Built on Open Protocols and Grounded Memory.</h1>
+            <p class="lead">Standalone chatbots answer questions. Enterprise AI agents perceive context, reason across live systems, invoke governed tools through <strong>MCP</strong>, collaborate across boundaries through <strong>A2A</strong>, and deliver auditable business execution.</p>
+            <div class="btn-group" style="margin-top:24px;">
+              <a href="#protocols" class="btn btn-azure">Explore MCP &amp; A2A Architecture</a>
+              <a href="contact.html?track=agents" class="btn btn-ghost-dark">Request Architecture Review</a>
+            </div>
+          </div>
+          <div style="border-radius:var(--radius-lg); overflow:hidden; border:1px solid var(--border-inverse); box-shadow:var(--shadow-lg);">
+            <img src="assets/images/agents-orchestration.jpg" alt="Enterprise AI agent orchestration and MCP protocol network visualization" style="width:100%; aspect-ratio:16/10; object-fit:cover;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single Agent vs Agentic AI Systems + GenAI Stack -->
+    <section class="section band-paper">
+      <div class="container">
+        <div class="split-asymmetric reveal">
+          <div>
+            <span class="eyebrow">The Enterprise GenAI Stack</span>
+            <h2 style="margin-bottom:16px;">Moving Up the Capability Stack Safely</h2>
+            <p>Production value does not come from raw model calls alone—it emerges when foundational models are combined with curated enterprise knowledge, standardized tool interfaces, deterministic guardrails, and multi-agent orchestration.</p>
+            <div class="table-wrap" style="margin-top:24px;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Dimension</th>
+                    <th>Single AI Agent</th>
+                    <th>Agentic AI System</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Scope</strong></td>
+                    <td>Focused, task-specific workflow</td>
+                    <td>Cross-functional, multi-step business process</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Primary Unit</strong></td>
+                    <td>One LLM + memory + tools</td>
+                    <td>Specialized agents coordinating under governance</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Collaboration</strong></td>
+                    <td>Human-to-agent interaction</td>
+                    <td>Supervisor, peer-to-peer, or A2A delegation</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Enterprise Use</strong></td>
+                    <td>Support triage, meeting synthesis, SQL querying</td>
+                    <td>Supply chain orchestration, SRE remediation, financial audit</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="diagram-frame">
+            <span class="card-index">G5INFOTECH REFERENCE VISUAL</span>
+            <h3 style="margin-bottom:14px;">GenAI Stack Integration</h3>
+            <img src="assets/images/genai-stack.jpg" alt="G5InfoTech GenAI Stack Integration diagram showing Foundational Models, Integration Strategies, AI Agents, and Compound AI Systems" style="width:100%; border-radius:var(--radius-sm); border:1px solid var(--border-hairline);">
+            <p style="font-size:0.86rem; color:var(--ink-muted); margin-top:14px;">We help engineering teams layer foundational models, RAG grounding, MCP integrations, and compound multi-agent orchestration into existing cloud and IT infrastructure without vendor lock-in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive MCP & A2A Protocol Blueprint -->
+    <section class="section" id="protocols">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Open Agentic Standards</span>
+          <h2>MCP &amp; A2A: Solving the Enterprise Integration Tangle</h2>
+          <p class="lead">Before open protocols, connecting <em>M</em> AI models to <em>N</em> enterprise data sources required <strong>M&times;N</strong> brittle custom integrations. <strong>Model Context Protocol (MCP)</strong> turns this into <strong>M+N</strong>—acting as &ldquo;USB-C for AI&rdquo;—while <strong>Agent-to-Agent (A2A)</strong> standardizes secure collaboration between specialized agents.</p>
+        </div>
+
+        <div class="diagram-frame reveal" style="margin-bottom:28px;">
+          <svg class="diagram-svg" viewBox="0 0 1040 360" role="img" aria-label="Architecture diagram showing Enterprise Host and Agents communicating via A2A protocol and connecting via MCP JSON-RPC 2.0 servers to CRM, ERP, Vector RAG, and Cloud SRE systems">
+            <defs>
+              <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#184070"/>
+              </marker>
+              <marker id="arrow-azure" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#006c99"/>
+              </marker>
+            </defs>
+
+            <!-- Background Panels -->
+            <rect x="12" y="18" width="295" height="324" rx="12" fill="#edf3fa" stroke="#184070" stroke-opacity="0.22"/>
+            <text x="32" y="48" fill="#184070" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">AGENT ORCHESTRATION LAYER (A2A)</text>
+
+            <rect x="372" y="18" width="268" height="324" rx="12" fill="#e8f6fd" stroke="#006c99" stroke-opacity="0.28"/>
+            <text x="392" y="48" fill="#006c99" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">MCP PROTOCOL LAYER (JSON-RPC)</text>
+
+            <rect x="706" y="18" width="322" height="324" rx="12" fill="#f3f1ea" stroke="#0f1b2d" stroke-opacity="0.16"/>
+            <text x="726" y="48" fill="#0f1b2d" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">ENTERPRISE SYSTEMS &amp; DATA</text>
+
+            <!-- Left: Agents -->
+            <rect x="32" y="72" width="255" height="66" rx="8" fill="#102b4d"/>
+            <text x="48" y="99" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600">Supervisor / Executive Agent</text>
+            <text x="48" y="120" fill="#cbd5e1" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">Goal decomposition, policy &amp; approval</text>
+
+            <rect x="32" y="168" width="255" height="62" rx="8" fill="#ffffff" stroke="#184070" stroke-width="1.5"/>
+            <text x="48" y="194" fill="#0f1b2d" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="600">Finance &amp; Ops Specialist Agent</text>
+            <text x="48" y="214" fill="#5b6b80" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">MCP Client + A2A Agent Card</text>
+
+            <rect x="32" y="254" width="255" height="62" rx="8" fill="#ffffff" stroke="#184070" stroke-width="1.5"/>
+            <text x="48" y="280" fill="#0f1b2d" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="600">Cloud SRE &amp; Support Agent</text>
+            <text x="48" y="300" fill="#5b6b80" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">MCP Client + Runbook Automation</text>
+
+            <!-- A2A Vertical Connector -->
+            <line x1="158" y1="138" x2="158" y2="165" stroke="#184070" stroke-width="2" marker-end="url(#arrow-navy)"/>
+            <line x1="158" y1="230" x2="158" y2="251" stroke="#184070" stroke-width="2" marker-end="url(#arrow-navy)" marker-start="url(#arrow-navy)"/>
+            <rect x="172" y="143" width="98" height="18" rx="4" fill="#ffffff" stroke="#184070" stroke-opacity="0.3"/>
+            <text x="180" y="156" fill="#184070" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">A2A Delegate</text>
+
+            <!-- Center: MCP Servers -->
+            <rect x="394" y="84" width="224" height="58" rx="8" fill="#ffffff" stroke="#006c99" stroke-width="1.5"/>
+            <text x="410" y="109" fill="#0f1b2d" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">MCP Server: Knowledge</text>
+            <text x="410" y="128" fill="#006c99" font-family="JetBrains Mono, monospace" font-size="10.5">Resources &middot; Hybrid RAG Search</text>
+
+            <rect x="394" y="168" width="224" height="58" rx="8" fill="#ffffff" stroke="#006c99" stroke-width="1.5"/>
+            <text x="410" y="193" fill="#0f1b2d" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">MCP Server: Core Apps</text>
+            <text x="410" y="212" fill="#006c99" font-family="JetBrains Mono, monospace" font-size="10.5">Tools &middot; CRM / ERP / Ticketing</text>
+
+            <rect x="394" y="252" width="224" height="58" rx="8" fill="#ffffff" stroke="#006c99" stroke-width="1.5"/>
+            <text x="410" y="277" fill="#0f1b2d" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">MCP Server: Governance</text>
+            <text x="410" y="296" fill="#006c99" font-family="JetBrains Mono, monospace" font-size="10.5">AuthZ &middot; Audit Log &middot; Guardrails</text>
+
+            <!-- Right: Enterprise Targets -->
+            <rect x="728" y="84" width="278" height="58" rx="8" fill="#ffffff" stroke="#0f1b2d" stroke-opacity="0.18"/>
+            <text x="744" y="109" fill="#0f1b2d" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Vector &amp; Graph Knowledge Stores</text>
+            <text x="744" y="128" fill="#5b6b80" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">SharePoint, Confluence, PDFs, Policies</text>
+
+            <rect x="728" y="168" width="278" height="58" rx="8" fill="#ffffff" stroke="#0f1b2d" stroke-opacity="0.18"/>
+            <text x="744" y="193" fill="#0f1b2d" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Transactional Enterprise APIs</text>
+            <text x="744" y="212" fill="#5b6b80" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">Salesforce, SAP, Jira, ServiceNow, SQL</text>
+
+            <rect x="728" y="252" width="278" height="58" rx="8" fill="#ffffff" stroke="#0f1b2d" stroke-opacity="0.18"/>
+            <text x="744" y="277" fill="#0f1b2d" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Identity, Telemetry &amp; Human Review</text>
+            <text x="744" y="296" fill="#5b6b80" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">RBAC, Entra ID, Observability &amp; Approvals</text>
+
+            <!-- Horizontal Connections -->
+            <line x1="287" y1="105" x2="390" y2="112" stroke="#006c99" stroke-width="2" marker-end="url(#arrow-azure)"/>
+            <line x1="287" y1="198" x2="390" y2="198" stroke="#006c99" stroke-width="2" marker-end="url(#arrow-azure)"/>
+            <line x1="287" y1="284" x2="390" y2="281" stroke="#006c99" stroke-width="2" marker-end="url(#arrow-azure)"/>
+
+            <line x1="618" y1="113" x2="724" y2="113" stroke="#184070" stroke-width="2" marker-end="url(#arrow-navy)"/>
+            <line x1="618" y1="197" x2="724" y2="197" stroke="#184070" stroke-width="2" marker-end="url(#arrow-navy)"/>
+            <line x1="618" y1="281" x2="724" y2="281" stroke="#184070" stroke-width="2" marker-end="url(#arrow-navy)"/>
+          </svg>
+        </div>
+
+        <div class="grid-2 reveal">
+          <div class="card">
+            <span class="card-index">VERTICAL INTEGRATION · AGENT &harr; TOOLS</span>
+            <h3>Model Context Protocol (MCP)</h3>
+            <p>Introduced as an open client-server standard over JSON-RPC 2.0, MCP allows any compliant LLM host or agent to discover and invoke enterprise <strong>Tools</strong>, read governed <strong>Resources</strong>, and load standardized <strong>Prompts</strong> without bespoke per-model glue code.</p>
+            <ul class="check-list" style="margin-top:12px;">
+              <li>Eliminates fragile M&times;N point-to-point connector maintenance</li>
+              <li>Enforces centralized authentication, scoping, and audit logging</li>
+              <li>Decouples your enterprise systems from model vendor churn</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="card-index">HORIZONTAL COORDINATION · AGENT &harr; AGENT</span>
+            <h3>Agent-to-Agent (A2A) Collaboration</h3>
+            <p>While MCP connects an agent to its tools and data, A2A enables distinct, specialized agents—potentially built on different frameworks or owned by different business units—to advertise capabilities via Agent Cards, delegate long-running tasks, and exchange structured artifacts.</p>
+            <ul class="check-list" style="margin-top:12px;">
+              <li>Cross-department orchestration (HR, Finance, Cloud SRE, Supply Chain)</li>
+              <li>Clear accountability boundaries per autonomous agent</li>
+              <li>Human-in-the-loop escalation for high-impact decisions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Agent Design Patterns Explorer -->
+    <section class="section band-stone" id="patterns">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Engineering Patterns</span>
+          <h2>How Production AI Agents Reason, Act &amp; Self-Correct</h2>
+          <p class="lead">Every enterprise agent combines five core components—<strong>Perception, Reasoning Engine, Memory, Tools/Actions, and Reflection</strong>—assembled into proven architectural patterns matched to task risk and complexity.</p>
+        </div>
+
+        <div data-tabs class="reveal">
+          <div class="tab-bar" role="tablist" aria-label="AI Agent Design Patterns">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-tab-target="pat-react">ReAct (Reason + Act)</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab-target="pat-codeact">CodeAct (Code as Action)</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab-target="pat-ar">Agentic RAG</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab-target="pat-mas">Multi-Agent Orchestration</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab-target="pat-reflect">Self-Reflection &amp; Guardrails</button>
+          </div>
+
+          <div class="tab-panel active" data-tab-panel="pat-react" role="tabpanel">
+            <div class="card split-asymmetric">
+              <div>
+                <span class="card-index">PATTERN 01 · ITERATIVE TOOL LOOP</span>
+                <h3>ReAct: Reason &rarr; Act &rarr; Observe</h3>
+                <p>Interleaves structured chain-of-thought reasoning with external tool calls. Instead of guessing from static training memory, the agent formulates a step, invokes an API or search tool, inspects the live result, and iterates until verified.</p>
+              </div>
+              <div>
+                <h4>Best Enterprise Fit</h4>
+                <ul class="check-list" style="margin-top:10px;">
+                  <li>Financial &amp; competitive research synthesizing live market data</li>
+                  <li>Customer support resolution verifying order status before replying</li>
+                  <li>Drastically lowers hallucination rates compared to pure prompting</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="pat-codeact" role="tabpanel">
+            <div class="card split-asymmetric">
+              <div>
+                <span class="card-index">PATTERN 02 · DETERMINISTIC PRECISION</span>
+                <h3>CodeAct: Writing &amp; Executing Code in a Sandbox</h3>
+                <p>Rather than approximating math or complex data transforms in natural language, the agent writes executable Python or SQL inside an isolated sandbox, runs it, observes output or errors, and refines deterministically.</p>
+              </div>
+              <div>
+                <h4>Best Enterprise Fit</h4>
+                <ul class="check-list" style="margin-top:10px;">
+                  <li>Financial reconciliation, variance modeling, and CSV/BI pipelines</li>
+                  <li>Automated ETL validation and structured report generation</li>
+                  <li>High accuracy where arithmetic approximations are unacceptable</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="pat-ar" role="tabpanel">
+            <div class="card split-asymmetric">
+              <div>
+                <span class="card-index">PATTERN 03 · ADAPTIVE KNOWLEDGE</span>
+                <h3>Agentic RAG: Multi-Hop Retrieval &amp; Reranking</h3>
+                <p>Upgrades static single-shot RAG into a dynamic researcher. The agent decomposes ambiguous executive queries, chooses across vector, keyword, and SQL sources, grades chunk relevance, and re-queries if evidence is incomplete.</p>
+              </div>
+              <div>
+                <h4>Best Enterprise Fit</h4>
+                <ul class="check-list" style="margin-top:10px;">
+                  <li>Legal, regulatory, and healthcare compliance Q&amp;A with citations</li>
+                  <li>Enterprise knowledge search across SharePoint, Confluence, and ERP</li>
+                  <li>Eliminates &ldquo;confident wrong answers&rdquo; from weak single-pass retrieval</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="pat-mas" role="tabpanel">
+            <div class="card split-asymmetric">
+              <div>
+                <span class="card-index">PATTERN 04 · COLLABORATIVE SPECIALIZATION</span>
+                <h3>Multi-Agent Systems (Supervisor, Peer &amp; Hybrid)</h3>
+                <p>Decomposes complex operations across specialized agents—each with scoped prompts, minimal tool permissions, and dedicated evaluation metrics—coordinated by a Supervisor agent or A2A choreography.</p>
+              </div>
+              <div>
+                <h4>Best Enterprise Fit</h4>
+                <ul class="check-list" style="margin-top:10px;">
+                  <li>End-to-end RFP generation (Researcher + Pricer + Legal Reviewer)</li>
+                  <li>Cloud SRE incident response (Telemetry + Root Cause + Remediation)</li>
+                  <li>Prevents context bloat and enforces least-privilege security</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="pat-reflect" role="tabpanel">
+            <div class="card split-asymmetric">
+              <div>
+                <span class="card-index">PATTERN 05 · QUALITY ASSURANCE</span>
+                <h3>Self-Reflection &amp; Critic Loops</h3>
+                <p>Introduces an explicit evaluator or critic pass before any output reaches a customer or production system—verifying policy adherence, factual grounding, formatting contracts, and security boundaries.</p>
+              </div>
+              <div>
+                <h4>Best Enterprise Fit</h4>
+                <ul class="check-list" style="margin-top:10px;">
+                  <li>AI-generated code review against architectural &amp; OWASP standards</li>
+                  <li>External executive communications and compliance filings</li>
+                  <li>Mandatory gating before autonomous write actions execute</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Production RAG Architecture -->
+    <section class="section band-paper" id="rag">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Grounded Enterprise Intelligence</span>
+          <h2>Production RAG Architecture: Accuracy Without Costly Retraining</h2>
+          <p class="lead">Retrieval-Augmented Generation (RAG) bridges an LLM's parametric reasoning with your proprietary, continuously changing enterprise knowledge—solving knowledge cutoffs, hallucinations, and audit traceability.</p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="card">
+            <span class="card-index">STAGE 01 · INDEXING</span>
+            <h3>Curate, Chunk &amp; Embed</h3>
+            <p>Ingest PDFs, SharePoint, wikis, and structured tables with semantic chunking, metadata tagging, and access-control lists (ACLs) preserved inside vector and graph stores.</p>
+          </article>
+          <article class="card">
+            <span class="card-index">STAGE 02 · HYBRID RETRIEVAL</span>
+            <h3>Search, Filter &amp; Rerank</h3>
+            <p>Combine dense semantic vectors with BM25 keyword precision and cross-encoder reranking—enforcing user permissions so no employee sees unauthorized documents.</p>
+          </article>
+          <article class="card">
+            <span class="card-index">STAGE 03 · GROUNDED GENERATION</span>
+            <h3>Cite, Evaluate &amp; Monitor</h3>
+            <p>Synthesize clear responses anchored by inline source citations, continuously scored via automated RAG evaluation (faithfulness, recall, latency, and cost per query).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Microsoft Copilot & Copilot Studio -->
+    <section class="section band-tint" id="copilot">
+      <div class="container">
+        <div class="split-asymmetric reveal">
+          <div>
+            <span class="eyebrow">Microsoft Ecosystem Enablement</span>
+            <h2 style="margin-bottom:14px;">Microsoft Copilot &amp; Custom Copilot Studio Agents</h2>
+            <p>For organizations standardized on Microsoft 365, Copilot unlocks immediate enterprise-wide productivity—provided data governance is addressed before licenses are distributed.</p>
+            <div class="grid-3" style="margin-top:22px; gap:14px;">
+              <div class="card" style="padding:18px;">
+                <div class="metric-large" style="font-size:1.95rem;">70%</div>
+                <p style="font-size:0.82rem;">Users report measurable productivity gains across daily workflows</p>
+              </div>
+              <div class="card" style="padding:18px;">
+                <div class="metric-large" style="font-size:1.95rem;">68%</div>
+                <p style="font-size:0.82rem;">Report higher output quality and stronger first drafts</p>
+              </div>
+              <div class="card" style="padding:18px;">
+                <div class="metric-large" style="font-size:1.95rem;">120 min</div>
+                <p style="font-size:0.82rem;">Average weekly time reclaimed per enabled knowledge worker</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="card-index">GOVERNANCE-FIRST ROLLOUT</span>
+            <h3>Remember: Copilot Readiness Is Data Governance Readiness</h3>
+            <p style="margin-bottom:16px;">Because M365 Copilot operates through the <strong>Microsoft Graph</strong> and <strong>Semantic Index</strong>, it inherits every existing SharePoint and OneDrive permission—instantly surfacing overshared files if hygiene is skipped.</p>
+            <ul class="check-list">
+              <li><strong>Phase 1 · Technical &amp; TCO Readiness:</strong> Licensing audit, identity configuration, and 15–20% budget dedicated to change management.</li>
+              <li><strong>Phase 2 · Security &amp; Permission Hygiene:</strong> Remediate overshared SharePoint sites, sensitivity labels, and DLP policies prior to launch.</li>
+              <li><strong>Phase 3 · Role Pilots &amp; Copilot Studio:</strong> Deploy departmental copilots for Sales, Finance, HR, and IT—plus custom low-code agents connected to line-of-business systems.</li>
+              <li><strong>Phase 4 · Adoption &amp; ROI Telemetry:</strong> Activate internal Champions and track actual time reclaimed per role.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="band-dark cta-panel reveal">
+          <div>
+            <span class="eyebrow">Architecture &amp; Delivery</span>
+            <h2 style="margin-bottom:12px;">Ready to Move From Chatbot Experiments to Production AI Agents?</h2>
+            <p class="lead">Schedule a focused architecture review with Satya Gunampalli to evaluate your RAG grounding, MCP/A2A integration strategy, or Microsoft Copilot security readiness.</p>
+          </div>
+          <div class="btn-group" style="justify-content:flex-end;">
+            <a href="contact.html?track=agents" class="btn btn-azure">Schedule Architecture Review</a>
+            <a href="sdlc.html" class="btn btn-ghost-dark">Explore AI-Powered SDLC &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link" style="margin-bottom:14px;">
+            <img src="assets/images/g5-logo.png" alt="G5InfoTech Logo" class="brand-logo" width="54" height="36" style="background:#fff; padding:4px 6px; border-radius:6px;">
+            <span class="brand-wordmark">
+              <span class="brand-name" style="color:#fff;">G5InfoTech</span>
+              <span class="brand-sub" style="color:#94a3b8;">AI First, Human Always</span>
+            </span>
+          </a>
+          <p style="font-size:0.88rem; max-width:34ch; margin-top:10px;">An AI-first enterprise advisory and agentic engineering consultancy helping leadership teams turn Generative AI into durable operational advantage.</p>
+          <p style="font-size:0.86rem; margin-top:14px;">
+            <a href="mailto:Satya@G5InfoTech.com" style="color:#7dd3fc;">Satya@G5InfoTech.com</a> &middot; <a href="tel:+14692783157" style="color:#cbd5e1;">469.278.3157</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Capabilities</h4>
+          <ul>
+            <li><a href="transformation.html">AI Transformation &amp; Maturity</a></li>
+            <li><a href="agents.html">AI Agents, MCP &amp; A2A</a></li>
+            <li><a href="agents.html#rag">Enterprise RAG Systems</a></li>
+            <li><a href="agents.html#copilot">Microsoft Copilot Rollout</a></li>
+            <li><a href="sdlc.html">AI-Powered SDLC &amp; SDD</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Advisory &amp; Learning</h4>
+          <ul>
+            <li><a href="services.html">Fractional AI Advisor</a></li>
+            <li><a href="services.html#coaching">Executive AI Coaching</a></li>
+            <li><a href="sdlc.html#cohort">12-Week SDD Cohort</a></li>
+            <li><a href="insights.html">Knowledge Hub &amp; Webinars</a></li>
+            <li><a href="https://satya-ai-guru.github.io/ai-transformation/" target="_blank" rel="noopener noreferrer">AI Transformation Playbook &nearr;</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About G5InfoTech</a></li>
+            <li><a href="about.html#leadership">Satya Gunampalli</a></li>
+            <li><a href="about.html#fellowship">GenAI Fellowship</a></li>
+            <li><a href="contact.html">Contact &amp; Briefings</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 G5InfoTech. All Rights Reserved.</span>
+        <span>Vendor-Agnostic Enterprise AI Advisory &middot; US-Based, Serving Global Clients</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
